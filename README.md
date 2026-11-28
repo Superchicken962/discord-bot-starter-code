@@ -2,7 +2,7 @@
 just some basic starter code for a discord bot using interactions for discord.js. Made this mainly for me to easily copy across my projects, but thought might as well make it public in case any one else wanted to use it.
 
 ## how to use
-1. Download the code and extract to folder 'discordBotStarter' inside your project directory.
+1. Download the code and place the `discordBotStarter` folder inside your project directory.
 2. Create your main entry file for the bot.
 3. Initialise the starter helpers inside your main file
 ```js
