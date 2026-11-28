@@ -56,3 +56,9 @@ const exp = {
 module.exports = exp;
 ```
 Make sure to export this object as the main export.
+
+5. Deploying commands
+To push / update commands for your bot to discord, a script is included in `discordBotStarter/deployCommands.js` which you can run like you would a normal node.js script.
+This assumes you have a config file with two values, your bot token with key `botToken` and its client id as `botClientId`. It assumes the file is named exactly `config.json`, in the parent directory of the script.
+As such, the config file should be added to the `.gitignore` file. Obviously this is just code to copy into your project, so you can freely edit it and change the import to be whichever else.
+The script also assumes deployment of 'application commands', so if you have any alternate requirements you will need to do it yourself.
